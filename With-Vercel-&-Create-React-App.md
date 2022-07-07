@@ -129,7 +129,7 @@ Decide who can acces the app:
 
 ### Create a database
 
-Please setup a databasein Mongodb Atlas: https://www.mongodb.com/atlas
+Please setup a database in Mongodb Atlas: https://www.mongodb.com/atlas
 
 If you already have a database you can use on of your clusters. (Mongodb Atlas offers one free cluster)
 
