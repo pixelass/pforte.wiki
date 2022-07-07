@@ -112,6 +112,27 @@ export default dbConnect;
 
 ```
 
+### Create a new GitHub app
+
+Please create a GitHub App: https://github.com/settings/apps/new
+
+Example for local development:
+
+- Homepage URL: http://localhost:3000
+- Callback URL: http://localhost:3000/api/auth/github
+
+![Screen Shot 2022-07-07 at 22 27 13](https://user-images.githubusercontent.com/1148334/177865604-e72325dc-5916-4784-aaf7-079576a15590.png)
+
+Decide who can acces the app:
+
+![Screen Shot 2022-07-07 at 22 29 08](https://user-images.githubusercontent.com/1148334/177865861-2d39b1a2-ab22-46a2-b71b-ca823c056b65.png)
+
+### Create a database
+
+Please setup a databasein Mongodb Atlas: https://www.mongodb.com/atlas
+
+If you already have a database you can use on of your clusters. (Mongodb Atlas offers one free cluster)
+
 ### Add environment variables
 
 Add a new file: `.env` and add your secrets and keys.
