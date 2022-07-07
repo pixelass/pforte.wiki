@@ -185,3 +185,6 @@ export default function App() {
 }
 ```
 
+Et Voilà, you are done. 
+
+Please take a look at [the example app](https://github.com/pixelass/pforte/tree/main/examples/vercel)
