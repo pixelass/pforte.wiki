@@ -112,7 +112,7 @@ export default dbConnect;
 
 ```
 
-### Add environemnt variables
+### Add environment variables
 
 Add a new file: `.env` and add your secrets and keys.
 
